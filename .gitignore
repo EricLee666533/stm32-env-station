@@ -1,0 +1,30 @@
+# ---------- Keil MDK 编译产物 ----------
+Objects/
+Listings/
+Output/
+*.uvguix.*
+*.bak
+*.dep
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lnp
+*.lst
+*.sct
+*.iex
+*.build_log.htm
+*.htm
+
+# ---------- 编辑器 / 系统 ----------
+.vscode/
+.idea/
+~$*
+Thumbs.db
+desktop.ini
+
+# ---------- 个人草稿 ----------
+草稿/
